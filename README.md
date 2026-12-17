@@ -56,13 +56,13 @@ This project focuses on analyzing customer shopping behavior to identify purchas
 - Female Customers generate slightly higher revenue as compared to their male counterparts.
 - Product ratings and purchasing patterns offered valuable insights for targeted marketing strategies.
 
-## 📊 Business Recommendations
+## 📊 What should the Management do now ?
 
-● Boost Subscriptions – Promote exclusive benefits for subscribers.
-● Customer Loyalty Programs – Reward repeat buyers to move them into the “Loyal” segment.
-● Review Discount Policy – Balance sales boosts with margin control.
-● Product Positioning – Highlight top-rated and best-selling products in campaigns.
-● Targeted Marketing – Focus efforts on high-revenue age groups and express-shipping users.
+- Boost Subscriptions – Promote exclusive benefits for subscribers.
+- Customer Loyalty Programs – Reward repeat buyers to move them into the “Loyal” segment.
+- Review Discount Policy – Balance sales boosts with margin control.
+- Product Positioning – Highlight top-rated and best-selling products in campaigns.
+- Targeted Marketing – Focus efforts on high-revenue age groups and express-shipping users.
   
 ## 📈 Dashboard & Visualizations
 
